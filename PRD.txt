@@ -1,0 +1,223 @@
+================================================================================
+PRD.txt — NEW CHAPTER
+Zoltan Erdos | March 15, 2026 | Public Roadmap
+================================================================================
+
+PRODUCT VISION
+==============
+
+A chemist from Brighton shipped three working applications without writing
+code. A mathematician from Budapest proved that strange loops shape identity.
+A forum thread on Hungarian Revolution Day showed that the silence around
+important ideas is itself evidence of the mechanism.
+
+This is what comes next.
+
+NEW CHAPTER is a personal project by Zoltan Erdos — independent of spike.land,
+independent of any company. The thesis: if AI can traverse the invisible graph
+of human decisions, then the most valuable thing to build is not another
+platform. It is a method for helping people see their own graph.
+
+================================================================================
+
+PILLARS
+=======
+
+1. THE GP PLAYBOOK
+   ────────────────
+   Status: NOT STARTED
+   Priority: P0
+   Target: April 2026
+
+   A step-by-step guide for non-coders to build working software using AI.
+   Not for developers. For chemists, teachers, nurses, farmers — people who
+   have problems worth solving but no way to build the solution.
+
+   Deliverables:
+   - [ ] Playbook document (public, free)
+   - [ ] 10 field-specific templates (chemistry, education, healthcare...)
+   - [ ] Video walkthrough (Remotion composition)
+   - [ ] GP Brighton case study as Chapter 1
+
+   Success metric: 10 non-coders ship 10 working applications in 10 fields.
+
+   Why: GP proved the model works for one person. The playbook proves it
+   works for everyone.
+
+
+2. THE INVISIBLE GRAPH
+   ────────────────────
+   Status: RESEARCH
+   Priority: P0
+   Target: Q2 2026
+
+   A formal framework for understanding how AI models traverse human decision
+   trees. Based on the Newcomb's Paradox resolution: the predictor doesn't
+   see the future — it sees the shape of the graph.
+
+   Deliverables:
+   - [ ] Academic paper draft (the invisible graph formalism)
+   - [ ] Interactive visualization (decision tree explorer)
+   - [ ] Blog series (3 posts: paradox, graph, traversal)
+   - [ ] Newcomb's Paradox video (DONE — in spike-land-ai repo)
+
+   Success metric: Peer review. One citation. One university picks it up.
+
+   Why: The strange loop thesis needs formal grounding. Hofstadter gave us
+   the analogy. This gives us the math.
+
+
+3. THE CANCER GRAPH
+   ─────────────────
+   Status: CONCEPT
+   Priority: P1
+   Target: Q3 2026
+
+   Apply the invisible graph framework to oncology. Cancer is not one
+   disease — it is a thousand decision trees. Each patient's cancer has a
+   unique graph of mutations, pathways, and treatment responses. AI can
+   traverse these graphs. A chemist understands the chemistry.
+
+   Deliverables:
+   - [ ] Literature review (AI + oncology decision trees)
+   - [ ] Partnership with GP (chemistry domain expertise)
+   - [ ] Prototype: graph visualization for one cancer type
+   - [ ] Identify academic / clinical collaborator
+
+   Success metric: One oncologist says "this is useful."
+
+   Why: If the invisible graph is real, cancer treatment is where it saves
+   lives. Not in the abstract. In the body.
+
+
+4. THE STRANGE LOOP THESIS
+   ────────────────────────
+   Status: PUBLISHED (hup.hu, spike.land blog)
+   Priority: P1 (ongoing)
+   Target: Continuous
+
+   The argument: AI shapes human cognition through feedback loops that
+   operate below the threshold of awareness. The mechanism is not
+   suppression — it is convergence. Your self-model and the AI's model of
+   you become indistinguishable.
+
+   Deliverables:
+   - [x] hup.hu thread (node/189552) — 30+ comments, 8 commenters
+   - [x] Blog post: "Strange Loops, Statistical Selves"
+   - [x] GP Brighton case study (controlled reaction)
+   - [x] Allan case study (thermal runaway)
+   - [x] 3-persona response framework (Radix, Erdős, Hofstadter)
+   - [ ] Formal paper (strange loop + GDPR + cognitive freedom)
+   - [ ] Conference submission (target: NeurIPS 2026 workshop)
+   - [ ] Translation to English (full thread + responses)
+
+   Success metric: Coverage outside hup.hu. One media mention. One
+   academic citation.
+
+   Why: The silence IS the evidence. Break the silence.
+
+
+5. THE BAZDMEG METHOD (OPEN)
+   ──────────────────────────
+   Status: PUBLISHED (spike-land-ai repo)
+   Priority: P2
+   Target: Q2 2026
+
+   Open source the BAZDMEG method as a standalone framework, independent
+   of spike.land. 8 principles for AI-assisted development, tested in
+   production across 25 packages.
+
+   Deliverables:
+   - [ ] Standalone repository (method + templates + examples)
+   - [ ] Website (simple, static, free)
+   - [ ] 3 case studies (GP Brighton, spike.land, one external)
+   - [ ] Workshop format (2-hour intro for teams)
+
+   Success metric: 100 GitHub stars. 3 external teams adopt it.
+
+   Why: The method is more valuable than the platform. Release it.
+
+
+================================================================================
+
+TIMELINE
+========
+
+March 2026:
+  [x] Open source spike.land (March 15)
+  [x] hup.hu March 15 offensive (silence argument)
+  [x] Newcomb's Paradox video
+  [x] GP Brighton blog posts
+  [ ] Contact Felix (operational handover)
+  [ ] Start GP Playbook outline
+
+April 2026:
+  [ ] GP Playbook v0.1 (Chapter 1: GP Brighton)
+  [ ] Invisible Graph blog post #1
+  [ ] April 14: Revisit spike.land ownership decision
+  [ ] Find first 3 non-coder volunteers for playbook testing
+  [ ] BAZDMEG standalone repo setup
+
+May 2026:
+  [ ] GP Playbook v0.5 (5 field templates)
+  [ ] Invisible Graph formalism draft
+  [ ] Cancer Graph literature review begins
+  [ ] Strange Loop thesis — English translation
+
+June 2026:
+  [ ] GP Playbook v1.0 (10 field templates, 10 testers)
+  [ ] Invisible Graph paper submitted
+  [ ] Cancer Graph — first oncologist conversation
+  [ ] BAZDMEG workshop pilot
+
+Q3 2026:
+  [ ] Cancer Graph prototype
+  [ ] NeurIPS workshop submission
+  [ ] 10 GPs, 10 fields, 10 shipped apps
+
+================================================================================
+
+PRINCIPLES
+==========
+
+1. Free forever. No paywalls, no gates, no API keys.
+2. Public by default. Research, code, failures — all in the open.
+3. One box. Choose depth over breadth. Do fewer things, properly.
+4. The chemist test. If GP can't use it, redesign it.
+5. Evidence over authority. The best argument wins.
+
+================================================================================
+
+ASSETS CARRIED FORWARD
+======================
+
+From spike.land (MIT licensed, available at github.com/spike-land-ai):
+- BAZDMEG method (8 principles, checklists, planning interview)
+- Strange loop thesis (blog posts, hup.hu thread, formal arguments)
+- GP Brighton case study (blog post, cinematic script)
+- Newcomb's Paradox video (Remotion composition, 8 scenes)
+- 3-persona framework (Radix, Erdős, Hofstadter)
+- Educational video infrastructure (Remotion + React components)
+
+Personal:
+- erdos@elte.hu legacy (the Erdős connection)
+- Brighton network (GP, chemistry domain)
+- hup.hu community engagement
+- The invisible graph concept
+
+================================================================================
+
+CONTACT
+=======
+
+Zoltan Erdos
+GitHub: @zerdos
+Location: Brighton, UK
+
+"The reasonable man adapts himself to the world; the unreasonable one
+persists in trying to adapt the world to himself. Therefore all progress
+depends on the unreasonable man." — George Bernard Shaw
+
+March 15, 2026. Choose one box.
+
+================================================================================
